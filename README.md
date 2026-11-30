@@ -58,10 +58,3 @@ Passionate about building reliable, verification-driven engineering solutions fo
 | **[Smart Robot Vacuum Simulation](https://github.com/KULLANICI-ADIN/projesupurge)** | Desktop autonomous cleaning simulation designed with MVC architecture and pathfinding logic. | `Java` `JavaFX` `MVC` |
 
 ---
-
-### 📊 GitHub Activity
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=KULLANICI-ADIN&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KULLANICI-ADIN&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</p>
